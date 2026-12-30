@@ -2,7 +2,7 @@ name = "social-content-flow-api"
 main = "src/index.js"
 compatibility_date = "2024-12-30"
 [vars]
-APP_ORIGIN = "https://YOUR-GITHUB-USERNAME.github.io"
+APP_ORIGIN = "https://ruskinbk.github.io"
 [triggers]
 crons = ["*/5 * * * *"]
 # Secrets: wrangler secret put SUPABASE_URL, SUPABASE_ANON_KEY,
